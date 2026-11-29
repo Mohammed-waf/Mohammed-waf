@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Mohammed 👋
 
-<!--
-**Mohammed-waf/Mohammed-waf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Currently building: ORGANIZER
+I'm a partner in **ORGANIZER**, a private web app my business partner and I use to run our business together.
 
-Here are some ideas to get you started:
+**What it does**
+- Tasks, goals and a weekly review for two partners
+- Money tracking in MAD with a 50/50 settle-up
+- Content pipeline and AI automation projects (leads, MRR)
+- Shared data, so we both see changes live
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I worked on**
+- Connected the app to a Supabase backend (database, login, row-level security)
+- Added email + password login
+- Fixed database permissions so signed-in partners can read and write
+
+**Stack:** JavaScript (no framework) · Supabase · Cloudflare Pages · Git/GitHub
+
+_The project is private, so the code isn't public._
