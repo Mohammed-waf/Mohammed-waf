@@ -21,5 +21,4 @@ _The project is private, so the code isn't public._
 ![Tasks](tasks.png)
 ![Calendar](calendar.png)
 ![Faceless Content](content.png)
-![AI Automation](automation.png)
-![Weekly Review](review.png)
+
