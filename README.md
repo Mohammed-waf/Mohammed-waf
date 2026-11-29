@@ -17,3 +17,8 @@ I'm a partner in **ORGANIZER**, a private web app my business partner and I use 
 **Stack:** JavaScript (no framework) · Supabase · Cloudflare Pages · Git/GitHub
 
 _The project is private, so the code isn't public._
+### Screenshots
+![Dashboard](dashboard.png)
+![Money](money.png)
+![Tasks](tasks.png)
+![Goals](goals.png)
